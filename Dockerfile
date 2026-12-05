@@ -11,7 +11,7 @@ FROM rocker/r-ver:${R_VERSION} AS server
 
 LABEL OBiBa=<dev@obiba.org>
 
-ARG ROCK_VERSION=2.3.0
+ARG ROCK_VERSION=2.3.1
 
 ENV ROCK_VERSION=${ROCK_VERSION}
 ENV ROCK_HOME=/srv

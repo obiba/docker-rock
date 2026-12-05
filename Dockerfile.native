@@ -11,7 +11,7 @@ FROM rocker/r-ver:${R_VERSION} AS server
 
 LABEL OBiBa=<dev@obiba.org>
 
-ARG ROCK_VERSION=2.3.0
+ARG ROCK_VERSION=2.3.1
 # set by docker build: amd64 or arm64
 ARG TARGETARCH
 
