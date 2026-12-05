@@ -5,7 +5,7 @@
 # https://github.com/obiba/docker-rock
 #
 
-ARG R_VERSION=4.6.1
+ARG R_VERSION=4.6.2
 
 FROM rocker/r-ver:${R_VERSION} AS server
 
