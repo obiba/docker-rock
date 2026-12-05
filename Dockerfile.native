@@ -17,8 +17,8 @@ ARG TARGETARCH
 
 ENV ROCK_VERSION=${ROCK_VERSION}
 ENV ROCK_HOME=/srv
-# Posit Package Manager serves prebuilt R packages for Ubuntu 24.04 (noble)
-ENV ROCK_REPOS=https://p3m.dev/cran/__linux__/noble/latest
+# Posit Package Manager serves prebuilt R packages for Ubuntu 26.04 (resolute), matching the rocker/r-ver base
+ENV ROCK_REPOS=https://p3m.dev/cran/__linux__/resolute/latest
 # accepted by the native executable, for compatibility with the JVM-based image
 ENV JAVA_OPTS=-Xmx1G
 

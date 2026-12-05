@@ -15,8 +15,8 @@ ARG ROCK_VERSION=2.3.1
 
 ENV ROCK_VERSION=${ROCK_VERSION}
 ENV ROCK_HOME=/srv
-# Posit Package Manager serves prebuilt R packages for Ubuntu 24.04 (noble)
-ENV ROCK_REPOS=https://p3m.dev/cran/__linux__/noble/latest
+# Posit Package Manager serves prebuilt R packages for Ubuntu 26.04 (resolute), matching the rocker/r-ver base
+ENV ROCK_REPOS=https://p3m.dev/cran/__linux__/resolute/latest
 ENV JAVA_OPTS="-Xmx1G -XX:+UseG1GC"
 ENV JAVA_HOME=/opt/java/openjdk
 ENV PATH="${JAVA_HOME}/bin:${PATH}"
