@@ -37,3 +37,7 @@ shell:
 
 stop:
 	docker stop rock-$(tag)
+
+trivy:
+	docker pull obiba/rock:latest
+	@trivy image --severity HIGH,CRITICAL obiba/rock:latest > trivy-report.txt
