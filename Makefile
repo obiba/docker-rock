@@ -4,8 +4,8 @@
 
 tag=snapshot
 no_cache=true
-r_version=4.6.1
-rock_version=2.3.0
+r_version=4.6.2
+rock_version=2.3.1
 port=8085
 user=administrator
 password=password
