@@ -15,6 +15,8 @@ ARG ROCK_VERSION=2.3.1
 
 ENV ROCK_VERSION=${ROCK_VERSION}
 ENV ROCK_HOME=/srv
+# R executable of the rocker/r-ver base: overrides r.exec of a conf/application.yml kept from an older image (/usr/bin/R)
+ENV R_EXEC=/usr/local/bin/R
 # Posit Package Manager serves prebuilt R packages for Ubuntu 26.04 (resolute), matching the rocker/r-ver base
 ENV ROCK_REPOS=https://p3m.dev/cran/__linux__/resolute/latest
 ENV JAVA_OPTS="-Xmx1G -XX:+UseG1GC"
